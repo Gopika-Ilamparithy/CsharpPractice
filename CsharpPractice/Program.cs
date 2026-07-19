@@ -1,5 +1,4 @@
-﻿
-//1.Calculate the area of a square using the AreaOfSquare class
+﻿//1.Calculate the area of a square using the AreaOfSquare class
 Console.WriteLine("Enter the length of the square:");
 int side = Convert.ToInt32(Console.ReadLine());
 int area = GettingStartedWithCSharp.CalculateAreaOfSquare(side);
@@ -94,4 +93,13 @@ foreach (int term in fibonacciSeries)
 {
     Console.Write(term + " ");
 }
+
+//12. Find the Highest Common Factor (HCF) or Greatest Common Factor (GCD) of a Number using FindHCF Method(Euclidean Algorithm)
+Console.WriteLine("Enter the first number:");
+int FirstNum = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Enter the second number:");
+int SecondNum = Convert.ToInt32(Console.ReadLine());
+int hcf = GettingStartedWithCSharp.FindHCF(FirstNum, SecondNum);
+Console.WriteLine($"The HCF of the {FirstNum} and {SecondNum} is:{hcf}");
+
 
